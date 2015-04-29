@@ -13,3 +13,11 @@ L.p. | Nazwa | Opis | Profil grupy | Nadgrupa | Podgrupy | Przypadki użycia | U
 1|Admin|Osoba posiadająca pełną kontrolę nad aplikacją|Pełna kontrola| | | | Logowanie, wstawianie, edycja, zmiana uprawnień, usuwanie użytkowników/prac/komentarzy
 2|User|Osoba zarejestrowana w aplikacji|Nazwa, hasło, email| | Premium user| |Logowanie, wstawianie, edycja, usuwanie
 3|Guest|Osoba niezarejestrowana, odwiedzająca aplikację|Odczyt danych| | | | Rejestracja
+
+|       | Przeglądanie profili | Rejestracja | Oglądanie prac/wpisów | Dodawanie prac/wpisów/komentarz | Edycja prac/komentarzy/wpisów | Usuwanie obiektów (prac/komentarzy/opisów) | Panel administratora |
+|-------|----------------------|-------------|-----------------------|---------------------------------|-------------------------------|--------------------------------------------|----------------------|
+| Admin |           x          |             |           x           |                x                |               x               |                      x                     |           x          |
+| User  |           x          |             |           x           |                x*               |               x*              |                     x*                     |                      |
+| Guest |           x          |      x      |           x           |                                 |                               |                                            |                      |
+
+## Specyfikacja przypadków użycia
