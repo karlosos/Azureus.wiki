@@ -21,3 +21,5 @@ L.p. | Nazwa | Opis | Profil grupy | Nadgrupa | Podgrupy | Przypadki użycia | U
 | Guest |           x          |      x      |           x           |                                 |                               |                                            |                      |
 
 ## Specyfikacja przypadków użycia
+
+![](https://github.com/karlosos/Azureus/raw/master/docs/Zadania%20PAI/Zad%203%20-%20Rysunek.png)
